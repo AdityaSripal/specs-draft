@@ -18,16 +18,18 @@ a composer (Sync-block contents and settlement), a remote proof signer, a derive
 pin different EEZ Core versions and use different Rollup0 payload encodings. They cannot validate or
 derive each other's chains.
 
-Neither implementation is a conforming Rollup0 client yet. The largest gaps common to both are the
-inbound protocol-transaction envelope, base-fee routing, the settlement wrapper and candidate
-domain, the validator threshold, and the unsafe-block announcement. `rollupX` is closer to the
+At these October baselines, neither implementation conforms to the Rollup0 specification. The
+largest gaps common to both are the inbound protocol-transaction envelope, base-fee routing, the
+settlement wrapper and candidate domain, the validator threshold, and the unsafe-block announcement. `rollupX` is closer to the
 specification in block production, headers, fees, and data availability. However, it adds
 consensus rules and actions that Rollup0 does not have.
 
 The [native-format update](A-rollup0-differences.md#a61-native-format-alignment) separately
-compares Rollup0 PR #235 and a later RollupX revision, checked on 2026-11-10. Their shared
-transaction encoding and source identity now match Appendix F; their execution and deployment
-differences remain explicit. The other implementation findings retain the October baselines above.
+compares merged Rollup0 PR #235 at `e7f9b150`, checked on 2026-11-23, and the RollupX revision
+checked on 2026-11-10. Their shared transaction encoding and source identity match Appendix F.
+The update also records #235's group checkpoints, reduced-gas admission policy, remaining failure
+classification issue, and L2 fork restrictions. Execution and deployment differences remain
+explicit. The other implementation findings retain the October baselines above.
 
 ## Appendices
 
