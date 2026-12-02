@@ -124,11 +124,11 @@ transactionHash = keccak256(0x45 || rlp(payload))
 ```
 
 `chainId` is the target Rollup0 EVM chain ID. `to` must equal the `EEZL2` predeploy. `input` is the
-complete ABI encoding of `executeIncomingCrossChainCall`, including `sourceAddress`, `sourceRollup`,
-the execution entry, and the lookup array. `value` must equal the inbound action value and the
-function's `value` argument. The sender is implicitly `SYSTEM_ADDRESS`; it is not encoded. There is
-no version, signature, nonce, access list, blob-hash list, or authorization list. Extra fields
-and trailing bytes are invalid.
+complete `executeIncomingCrossChainCall` calldata under the `EEZL2` ABI selected at genesis.
+The envelope's `value` must equal the value authorized for the incoming call and is supplied to
+`EEZL2` as `msg.value`. The sender is implicitly `SYSTEM_ADDRESS`. There is no encoded sender,
+version, signature, nonce, access list, blob-hash list, or authorization list. Extra fields and
+trailing bytes are invalid.
 
 The envelope has no gas-price, fee-cap, priority-fee, or payer field and charges no L2 fee. Adding
 a fee payer or fee fields requires a separately specified protocol change and Rollup0 hardfork.

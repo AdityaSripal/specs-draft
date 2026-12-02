@@ -11,13 +11,13 @@ first candidate and announcement protocols; their zero-based binary envelopes st
 |---|---|
 | candidate protocol domain | `EEZ_ROLLUP0_CANDIDATE_V1` |
 | Rollup0 blob payload | `0x00` |
-| type-`0x45` inbound envelope | integer `0` |
 | unsafe-block protocol domain | `EEZ_ROLLUP0_UNSAFE_BLOCK_V1` |
 | unsafe-block announcement envelope | integer `0` |
 
 A change in one namespace does not silently change another. Each decoder validates its own value.
 The unsafe-block announcement includes its numeric version directly in the signed preimage; a
 candidate attestation covers the blob-payload version through the authenticated blob contents.
+The type-`0x45` inbound transaction defined in Section D.5 has no version field.
 
 !!! danger "PRODUCTION BLOCKER: pin the complete EEZ Core wire and digest version"
     The EEZ chapters currently bundled in this repository still define the older

@@ -25,11 +25,10 @@ specification in block production, headers, fees, and data availability. However
 consensus rules and actions that Rollup0 does not have.
 
 The [native-format update](A-rollup0-differences.md#a61-native-format-alignment) separately
-compares merged Rollup0 PR #235 at `e7f9b150`, checked on 2026-11-23, and the RollupX revision
-checked on 2026-11-10. Their shared transaction encoding and source identity match Appendix F.
-The update also records #235's group checkpoints, reduced-gas admission policy, remaining failure
-classification issue, and L2 fork restrictions. Execution and deployment differences remain
-explicit. The other implementation findings retain the October baselines above.
+compares Rollup0 at `3eb4c25f`, checked on 2026-12-02, with RollupX at `ff7a5cdc`, checked on
+2026-11-10. Their shared transaction encoding and source identity match Appendix F. The update
+also covers Rollup0's group checkpoints, reduced-gas admission policy after PR #268, and L2 fork
+restrictions. The other implementation findings retain the October baselines above.
 
 ## Appendices
 

@@ -152,7 +152,7 @@ The inbound call has the following caller path:
 
 ```text
 SYSTEM_ADDRESS
-    -> EEZL2.executeIncomingCrossChainCall(..., sourceAddress, sourceRollup, ...)
+    -> EEZL2.executeIncomingCrossChainCall(...)
     -> proxy(sourceAddress, sourceRollup).executeOnBehalf(destination, data)
     -> destination
 ```
